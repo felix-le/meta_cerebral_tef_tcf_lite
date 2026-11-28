@@ -1195,7 +1195,7 @@ export default function Test() {
       setSTransErr(e instanceof Error ? e.message : 'Transcription impossible.');
     }
   };
-  // TTS for the AI examiner reply: reset the audio session back to
+  // TTS for the AI partner reply: reset the audio session back to
   // playback (recording leaves allowsRecording=true, which mutes Speech on
   // iOS), then speak exactly the given reply text. Two modes: automatic
   // (after debate, with onDone/onSpeakError callbacks) and manual replay
